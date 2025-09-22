@@ -52,7 +52,6 @@ Terraform
 
 project_id = "your-kredivo-gcp-project-id"
 region     = "asia-southeast2"
-zone       = "asia-southeast2-a"
 // add other variables required by the main.tf in this directory
 
 ```
